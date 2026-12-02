@@ -76,11 +76,15 @@
               url: https://totalbattle.com/en
             - !Link
               ico: <i class="fa-solid fa-robot"></i>
+              lbl: Chests Tango
+              url: https://chesttracker.com/counts/RMJQPBSN7V
+            - !Link
+              ico: <i class="fa-solid fa-robot"></i>
               lbl: Chests Tangodemy
               url: https://chesttracker.com/counts/2XBPQ5VTBG
             - !Link
               ico: <i class="fa-solid fa-robot"></i>
-              lbl: Chests SK Tango K69
+              lbl: Chests SK
               url: https://chesttracker.com/counts/YTVPS7GGE7
             - !Link
               ico: <i class="fa-solid fa-robot"></i>
