@@ -393,7 +393,7 @@
               ico: <i class="fa-solid fa-cubes-stacked"></i>
               lbl: Rudder
               url: >-
-                https://lifecycle.vpsmgmt.tools/
+                https://lifecycle.zta.corp-apps.com/rudder/index.html
             - !Link
               ico: <i class="fa-solid fa-boxes-stacked"></i>
               lbl: Wazuh
