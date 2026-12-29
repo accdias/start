@@ -366,6 +366,11 @@
                 https://itsm.corp-it.online/portal/
             - !Link
               ico: <i class="fa-solid fa-lock"></i>
+              lbl: GDS Halo Self-service Portal
+              url: >-
+                https://itsm.corp-it.online/portal/home
+            - !Link
+              ico: <i class="fa-solid fa-lock"></i>
               lbl: BigHaiku
               url: >-
                 https://bighaiku-api.techcorpapps.com/
