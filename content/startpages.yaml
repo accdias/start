@@ -361,6 +361,11 @@
                 https://git.internal.ru.com/
             - !Link
               ico: <i class="fa-solid fa-lock"></i>
+              lbl: Halo Self-service Portal
+              url: >-
+                https://itsm.corp-it.online/portal/
+            - !Link
+              ico: <i class="fa-solid fa-lock"></i>
               lbl: BigHaiku
               url: >-
                 https://bighaiku-api.techcorpapps.com/
